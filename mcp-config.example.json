@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "supertonic": {
+      "command": "python",
+      "args": ["-m", "mcp_server"],
+      "cwd": "/absolute/path/to/supertonic-mcp",
+      "env": {
+        "SUPERTONIC_MCP_OUTPUT_DIR": "/absolute/path/to/supertonic-mcp/outputs/mcp",
+        "FASTMCP_SHOW_SERVER_BANNER": "false"
+      }
+    }
+  }
+}
